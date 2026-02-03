@@ -340,7 +340,7 @@ body {
 header {
   position: fixed;
   top: 0;
-  width: 100%;
+  width: 90%;
   padding: 2rem 5%;
   display: flex;
   justify-content: space-between;
